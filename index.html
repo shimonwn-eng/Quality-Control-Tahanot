@@ -567,6 +567,194 @@
   }
   .toast.show { opacity: 1; transform: translateY(0); }
 
+  /* ── HOME SCREEN ── */
+  #screen-home {
+    padding: 30px 20px;
+  }
+  .home-logo {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .home-logo .logo-big {
+    font-size: 56px;
+    display: block;
+    margin-bottom: 10px;
+  }
+  .home-logo h1 {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--green);
+  }
+  .home-logo p {
+    font-size: 13px;
+    color: var(--gray);
+    margin-top: 4px;
+  }
+  .home-btn {
+    width: 100%;
+    background: white;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    margin-bottom: 14px;
+    text-align: right;
+    transition: all 0.2s;
+    box-shadow: var(--shadow);
+  }
+  .home-btn:active { transform: scale(0.98); }
+  .home-btn.primary { border-color: var(--green); background: var(--green-light); }
+  .home-btn.secondary { border-color: #009688; background: #e0f2f1; }
+  .home-btn-icon {
+    font-size: 36px;
+    flex-shrink: 0;
+  }
+  .home-btn-text h3 { font-size: 17px; font-weight: 800; color: var(--text); margin-bottom: 3px; }
+  .home-btn-text p { font-size: 12px; color: var(--gray); font-weight: 400; }
+
+  /* ── CHECKLIST SCREEN ── */
+  #screen-checklist {
+    padding: 20px 20px 100px;
+  }
+  .cl-header-card {
+    background: linear-gradient(135deg, #004d40, #009688);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    color: white;
+    margin-bottom: 16px;
+  }
+  .cl-header-card h2 { font-size: 18px; font-weight: 800; margin-bottom: 14px; }
+  .cl-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .cl-meta-item {}
+  .cl-meta-label { font-size: 11px; opacity: 0.75; font-weight: 600; margin-bottom: 4px; }
+  .cl-meta-input {
+    width: 100%;
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 8px;
+    padding: 9px 11px;
+    color: white;
+    font-size: 14px;
+    font-family: 'Heebo', sans-serif;
+    direction: rtl;
+  }
+  .cl-meta-input::placeholder { color: rgba(255,255,255,0.6); }
+  .cl-meta-input:focus { outline: none; background: rgba(255,255,255,0.3); }
+
+  .cl-table {
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .cl-table-header {
+    display: grid;
+    grid-template-columns: 1fr 80px 90px;
+    background: #004d40;
+    color: white;
+    padding: 12px 16px;
+    font-size: 12px;
+    font-weight: 700;
+    gap: 8px;
+  }
+  .cl-row {
+    display: grid;
+    grid-template-columns: 1fr 80px 90px;
+    padding: 13px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    gap: 8px;
+    align-items: center;
+  }
+  .cl-row:last-child { border-bottom: none; }
+  .cl-row-num {
+    font-size: 11px;
+    color: var(--gray);
+    font-weight: 700;
+    margin-left: 6px;
+  }
+  .cl-action {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.4;
+  }
+  .cl-check-wrap {
+    display: flex;
+    justify-content: center;
+  }
+  .cl-check {
+    width: 36px; height: 36px;
+    border-radius: 8px;
+    border: 2px solid var(--border);
+    background: var(--gray-light);
+    font-size: 18px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.15s;
+    font-family: 'Heebo', sans-serif;
+  }
+  .cl-check.done { background: var(--green); border-color: var(--green); color: white; }
+  .cl-notes-input {
+    width: 100%;
+    padding: 7px 9px;
+    border: 1.5px solid var(--border);
+    border-radius: 6px;
+    font-size: 12px;
+    font-family: 'Heebo', sans-serif;
+    direction: rtl;
+    color: var(--text);
+    background: var(--gray-light);
+  }
+  .cl-notes-input:focus { outline: none; border-color: #009688; background: white; }
+
+  .cl-summary-bar {
+    background: white;
+    border-radius: var(--radius-sm);
+    padding: 14px 18px;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .cl-count { font-size: 15px; font-weight: 800; color: var(--green); }
+  .cl-count span { color: var(--gray); font-weight: 400; font-size: 13px; }
+
+  .cl-pdf-btn {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #004d40, #009688);
+    color: white;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 16px;
+    font-weight: 800;
+    font-family: 'Heebo', sans-serif;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 4px 16px rgba(0,150,136,0.35);
+    margin-bottom: 10px;
+  }
+  .cl-back-btn {
+    width: 100%;
+    padding: 13px;
+    background: white;
+    color: var(--gray);
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 14px;
+    font-weight: 700;
+    font-family: 'Heebo', sans-serif;
+    cursor: pointer;
+  }
+
   /* PDF hidden render */
   #pdf-render {
     position: fixed;
@@ -632,8 +820,31 @@
   <div class="nav-pills" id="nav-pills"></div>
 </div>
 
+<!-- ── SCREEN: HOME ── -->
+<div id="screen-home" class="screen active">
+  <div class="home-logo">
+    <span class="logo-big">🏭</span>
+    <h1>אבטחת איכות מעבדה</h1>
+    <p>ניר עציון</p>
+  </div>
+  <button class="home-btn primary" onclick="showScreen('cover')">
+    <span class="home-btn-icon">📋</span>
+    <div class="home-btn-text">
+      <h3>ביקורת איכות</h3>
+      <p>בדיקה מקיפה של התחנה עם ציון כולל ודוח PDF</p>
+    </div>
+  </button>
+  <button class="home-btn secondary" onclick="showScreen('checklist')">
+    <span class="home-btn-icon">✅</span>
+    <div class="home-btn-text">
+      <h3>צ'קליסט יומי – תחנת קצה</h3>
+      <p>סימון V על פעולות יומיות בתחנה</p>
+    </div>
+  </button>
+</div>
+
 <!-- ── SCREEN: COVER ── -->
-<div id="screen-cover" class="screen active">
+<div id="screen-cover" class="screen">
   <div class="cover-card">
     <h2>📋 פרטי ביקורת</h2>
 
@@ -667,6 +878,48 @@
     </div>
   </div>
   <button class="start-btn" onclick="startInspection()">▶ התחל ביקורת</button>
+</div>
+
+<!-- ── SCREEN: CHECKLIST ── -->
+<div id="screen-checklist" class="screen">
+  <div class="cl-header-card">
+    <h2>✅ צ'קליסט יומי – תחנת קצה</h2>
+    <div class="cl-meta">
+      <div class="cl-meta-item">
+        <div class="cl-meta-label">שם ממלא הצ'קליסט</div>
+        <input type="text" class="cl-meta-input" id="cl-name" placeholder="שם...">
+      </div>
+      <div class="cl-meta-item">
+        <div class="cl-meta-label">שם התחנה</div>
+        <input type="text" class="cl-meta-input" id="cl-station" placeholder="תחנה...">
+      </div>
+      <div class="cl-meta-item">
+        <div class="cl-meta-label">תאריך</div>
+        <input type="date" class="cl-meta-input" id="cl-date">
+      </div>
+      <div class="cl-meta-item">
+        <div class="cl-meta-label">שעה</div>
+        <input type="time" class="cl-meta-input" id="cl-time">
+      </div>
+    </div>
+  </div>
+
+  <div class="cl-summary-bar">
+    <div>בוצע:</div>
+    <div class="cl-count" id="cl-count">0 <span>/ 12</span></div>
+  </div>
+
+  <div class="cl-table">
+    <div class="cl-table-header">
+      <div>פעולה</div>
+      <div style="text-align:center">בוצע ✓</div>
+      <div>הערות</div>
+    </div>
+    <div id="cl-rows"></div>
+  </div>
+
+  <button class="cl-pdf-btn" onclick="generateChecklistPDF()">📄 ייצא PDF</button>
+  <button class="cl-back-btn" onclick="showScreen('home')">→ חזרה לתפריט</button>
 </div>
 
 <!-- ── SCREEN: SECTIONS ── -->
@@ -821,19 +1074,20 @@ const SECTIONS = [
   },
   {
     id: 'daily', icon: '✅', title: 'צ\'קליסט יומי – תחנת קצה', color: '#009688',
+    checklistOnly: true,
     items: [
       'שמירת דוגמאות מזון ל-72 שעות',
       'בדיקת פגי תוקף במקררים + מחסן',
-      'בדיקת טמפ\' בקבלת סחורה מהמשאית (חם מינ\' 65°צ, קר מקס\' 5°צ)',
-      'בדיקת טמפ\' לאחר חימום (מינ\' 80°צ)',
-      'בדיקת טמפ\' בפס הגשה (חם מינ\' 65°צ, קר מקס\' 5°צ)',
-      'חיטוי פירות + ירקות (1 טבלית לכל 10 ליטר מים)',
+      'בדיקת טמפ\' בקבלת סחורה מהמשאית',
+      'בדיקת טמפ\' לאחר חימום',
+      'בדיקת טמפ\' בפס הגשה',
+      'חיטוי פירות + ירקות',
       'ניקיון מקררים + שולחנות עבודה וציוד במטבח',
       'ניקיון אזור פסי הגשה כולל אזור לחמים ושתייה',
       'תיעוד טפסים',
       'אחסון רטבים פתוחים במקרר',
-      'עבודה לפי צבעים (ירקות גולמי-צהוב, ירקות לאחר חיטוי-ירוק, עוף גולמי-לבן)',
-      'אחסון במקררים לפי נהלים (מוכן בנפרד, גולמי בנפרד)'
+      'עבודה לפי צבעים',
+      'אחסון במקררים לפי נהלים'
     ]
   }
 ];
@@ -930,14 +1184,17 @@ function buildSections() {
 
     // items
     const itemsList = card.querySelector(`#items-${si}`);
+    const isChecklist = !!sec.checklistOnly;
     sec.items.forEach((item, ii) => {
       const row = document.createElement('div');
       row.className = 'item-row';
+      const btns = isChecklist
+        ? `<button class="status-btn" data-val="תקין" data-si="${si}" data-ii="${ii}" onclick="setStatus(${si},${ii},'תקין')">✓ בוצע</button>
+           <button class="status-btn" data-val="לא תקין" data-si="${si}" data-ii="${ii}" onclick="setStatus(${si},${ii},'לא תקין')">✗ לא בוצע</button>`
+        : STATUS_OPTIONS.map(s => `<button class="status-btn" data-val="${s}" data-si="${si}" data-ii="${ii}" onclick="setStatus(${si},${ii},'${s}')">${shortLabel(s)}</button>`).join('');
       row.innerHTML = `
         <div class="item-text">${item}</div>
-        <div class="item-controls" id="ctrl-${si}-${ii}">
-          ${STATUS_OPTIONS.map(s => `<button class="status-btn" data-val="${s}" data-si="${si}" data-ii="${ii}" onclick="setStatus(${si},${ii},'${s}')">${shortLabel(s)}</button>`).join('')}
-        </div>
+        <div class="item-controls" id="ctrl-${si}-${ii}">${btns}</div>
       `;
       itemsList.appendChild(row);
     });
@@ -1245,11 +1502,137 @@ async function generatePDF() {
 }
 
 // ══════════════════════════════════════════════
-// HELPERS
+// CHECKLIST DAILY
 // ══════════════════════════════════════════════
+const CL_ITEMS = [
+  'שמירת דוגמאות מזון ל-72 שעות',
+  'בדיקת פגי תוקף במקררים + מחסן',
+  'בדיקת טמפ\' בקבלת סחורה מהמשאית (חם מינ\' 65°צ, קר מקס\' 5°צ)',
+  'בדיקת טמפ\' לאחר חימום (מינ\' 80°צ)',
+  'בדיקת טמפ\' בפס הגשה (חם מינ\' 65°צ, קר מקס\' 5°צ)',
+  'חיטוי פירות + ירקות (1 טבלית לכל 10 ליטר מים)',
+  'ניקיון מקררים + שולחנות עבודה וציוד במטבח',
+  'ניקיון אזור פסי הגשה כולל אזור לחמים ושתייה',
+  'תיעוד טפסים',
+  'אחסון רטבים פתוחים במקרר',
+  'עבודה לפי צבעים (ירקות גולמי-צהוב, ירקות לאחר חיטוי-ירוק, עוף גולמי-לבן)',
+  'אחסון במקררים לפי נהלים (מוכן בנפרד, גולמי בנפרד)'
+];
+
+let clState = CL_ITEMS.map(() => ({ done: false, notes: '' }));
+
+function initChecklist() {
+  const now = new Date();
+  document.getElementById('cl-date').value = now.toISOString().split('T')[0];
+  document.getElementById('cl-time').value = now.toTimeString().slice(0,5);
+
+  const wrap = document.getElementById('cl-rows');
+  wrap.innerHTML = '';
+  CL_ITEMS.forEach((item, i) => {
+    const row = document.createElement('div');
+    row.className = 'cl-row';
+    row.innerHTML = `
+      <div class="cl-action"><span class="cl-row-num">${i+1}.</span> ${item}</div>
+      <div class="cl-check-wrap">
+        <div class="cl-check" id="clcheck-${i}" onclick="toggleCL(${i})"></div>
+      </div>
+      <div>
+        <input type="text" class="cl-notes-input" placeholder="הערה..." oninput="clState[${i}].notes=this.value">
+      </div>
+    `;
+    wrap.appendChild(row);
+  });
+  updateCLCount();
+}
+
+function toggleCL(i) {
+  clState[i].done = !clState[i].done;
+  const el = document.getElementById(`clcheck-${i}`);
+  el.classList.toggle('done', clState[i].done);
+  el.textContent = clState[i].done ? '✓' : '';
+  updateCLCount();
+}
+
+function updateCLCount() {
+  const done = clState.filter(c => c.done).length;
+  document.getElementById('cl-count').innerHTML = `${done} <span>/ ${CL_ITEMS.length}</span>`;
+}
+
+async function generateChecklistPDF() {
+  const name    = document.getElementById('cl-name').value || '—';
+  const station = document.getElementById('cl-station').value || '—';
+  const date    = document.getElementById('cl-date').value;
+  const time    = document.getElementById('cl-time').value;
+  const done    = clState.filter(c => c.done).length;
+
+  const render = document.getElementById('pdf-render');
+  let rows = CL_ITEMS.map((item, i) => {
+    const s = clState[i];
+    const color = s.done ? '#2d7a4f' : '#c0392b';
+    const mark  = s.done ? '✓ בוצע' : '✗ לא בוצע';
+    return `<tr>
+      <td style="padding:8px 12px;border-bottom:1px solid #eee;font-size:13px;font-weight:600">${i+1}. ${item}</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #eee;text-align:center;font-weight:800;color:${color};font-size:13px">${mark}</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #eee;font-size:12px;color:#555">${s.notes || ''}</td>
+    </tr>`;
+  }).join('');
+
+  render.innerHTML = `
+    <div style="font-family:'Heebo',sans-serif;direction:rtl;padding:40px;background:white">
+      <div style="text-align:center;margin-bottom:20px">
+        <div style="font-size:24px;font-weight:800;color:#004d40">צ'קליסט יומי – תחנת קצה</div>
+        <div style="font-size:13px;color:#666;margin-top:4px">ניר עציון</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px">
+        <div style="background:#f8f9fa;border-radius:8px;padding:12px 16px"><div style="font-size:11px;color:#888;font-weight:700;margin-bottom:4px">ממלא הצ'קליסט</div><div style="font-size:15px;font-weight:700">${name}</div></div>
+        <div style="background:#f8f9fa;border-radius:8px;padding:12px 16px"><div style="font-size:11px;color:#888;font-weight:700;margin-bottom:4px">תחנה</div><div style="font-size:15px;font-weight:700">${station}</div></div>
+        <div style="background:#f8f9fa;border-radius:8px;padding:12px 16px"><div style="font-size:11px;color:#888;font-weight:700;margin-bottom:4px">תאריך</div><div style="font-size:15px;font-weight:700">${formatDate(date)}</div></div>
+        <div style="background:#f8f9fa;border-radius:8px;padding:12px 16px"><div style="font-size:11px;color:#888;font-weight:700;margin-bottom:4px">שעה</div><div style="font-size:15px;font-weight:700">${time}</div></div>
+      </div>
+      <div style="background:#004d40;color:white;border-radius:10px;padding:14px 20px;text-align:center;margin-bottom:20px">
+        <div style="font-size:36px;font-weight:800;line-height:1">${done}/${CL_ITEMS.length}</div>
+        <div style="font-size:13px;opacity:0.8">פעולות בוצעו</div>
+      </div>
+      <table style="width:100%;border-collapse:collapse;border-radius:8px;overflow:hidden">
+        <thead>
+          <tr style="background:#004d40;color:white">
+            <th style="padding:10px 12px;text-align:right;font-size:13px">פעולה</th>
+            <th style="padding:10px 12px;text-align:center;font-size:13px">סטטוס</th>
+            <th style="padding:10px 12px;text-align:right;font-size:13px">הערות</th>
+          </tr>
+        </thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>`;
+
+  await new Promise(r => setTimeout(r, 300));
+  try {
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF({ orientation: 'p', unit: 'mm', format: 'a4' });
+    const canvas = await html2canvas(render, { scale: 1.5, useCORS: true, logging: false });
+    const imgData = canvas.toDataURL('image/jpeg', 0.85);
+    const pdfW = pdf.internal.pageSize.getWidth();
+    const pdfH = pdf.internal.pageSize.getHeight();
+    const imgH = pdfW / (canvas.width / canvas.height);
+    let y = 0, remaining = imgH;
+    while (remaining > 0) {
+      if (y > 0) pdf.addPage();
+      pdf.addImage(imgData, 'JPEG', 0, -y, pdfW, imgH);
+      y += pdfH; remaining -= pdfH;
+    }
+    pdf.save(`צ'קליסט_${station}_${date}.pdf`);
+    showToast('✅ הדוח נוצר בהצלחה!');
+  } catch(e) { showToast('שגיאה ביצירת PDF'); console.error(e); }
+}
+
+// Init checklist when screen opens — handled inside showScreen
 function showScreen(name) {
   document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
   document.getElementById(`screen-${name}`).classList.add('active');
+  const inSections = name === 'sections';
+  document.getElementById('header-progress').style.display = inSections ? 'flex' : 'none';
+  document.getElementById('section-nav').style.display = inSections ? 'block' : 'none';
+  if (name === 'checklist') initChecklist();
 }
 
 function showToast(msg) {
